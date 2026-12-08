@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Days Between Dates</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Days Between Dates</h1>
+
+    <form id="date-form">
+      <label for="start-date">Start date</label>
+      <input type="date" id="start-date" required>
+
+      <label for="end-date">End date</label>
+      <input type="date" id="end-date" required>
+
+      <label class="checkbox">
+        <input type="checkbox" id="include-end">
+        Include the end date (add 1 day)
+      </label>
+
+      <button type="submit">Calculate</button>
+    </form>
+
+    <p id="result" aria-live="polite"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
